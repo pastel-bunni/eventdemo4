@@ -1,0 +1,23 @@
+:root{--paper:#fffdf8;--bg:#eee8dd;--ink:#3b3a33;--green:#66775a;--gold:#a98b4f;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--paper:#22231e;--bg:#171814;--ink:#eee8da;--green:#aebd9f;--gold:#cdb074;color-scheme:dark}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.2rem/1.65 "Cormorant Garamond",serif;text-align:center}
+main{max-width:40rem;margin:1.5rem auto;background:var(--paper);border:4px double var(--gold);padding:0 1.5rem}
+header{padding:3rem 0}
+h1{font:400 clamp(3.2rem,14vw,5.8rem)/1.15 "Great Vibes",cursive;color:var(--green);margin:1.2rem 0}
+h1 span{display:block;font-size:.5em;color:var(--gold)}
+h2{font:400 2.6rem/1.2 "Great Vibes",cursive;color:var(--green);margin:0 0 1rem}
+h3{margin:0}
+section{padding:2.5rem 0}
+.sprig{width:11rem;fill:var(--green);stroke:var(--green)}
+a.btn,button{display:inline-block;background:none;color:var(--ink);border:1px solid var(--gold);outline:1px solid var(--gold);outline-offset:3px;padding:.6rem 2rem;font:600 1.15rem "Cormorant Garamond",serif;text-decoration:none;cursor:pointer}
+ol{list-style:none;padding:0;margin:0}
+li{padding:.6rem 0}
+li b{display:block;color:var(--gold);font-style:italic}
+label{display:block;margin-bottom:1.2rem}
+input,select{display:block;width:100%;border:0;border-bottom:1px solid var(--gold);background:var(--paper);color:var(--ink);font:inherit;text-align:center;text-align-last:center;padding:.3rem}
+:focus-visible{outline:2px solid var(--green);outline-offset:3px}
+dialog{border:4px double var(--gold);background:var(--paper);color:var(--ink);text-align:center;max-width:22rem;padding:2rem}
+dialog::backdrop{background:#0008}
+footer{padding:2rem 0;font-size:1rem;font-style:italic}
