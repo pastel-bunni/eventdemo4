@@ -8,3 +8,12 @@ document.getElementById('form').addEventListener('submit', e => {
   document.getElementById('thanks').showModal();
   e.target.reset();
 });
+
+const intro = document.getElementById('intro');
+const page = document.querySelector('main');
+intro.hidden = false;
+page.inert = true;
+document.getElementById('seal').addEventListener('click', () => {
+  intro.classList.add('open');
+  page.inert = false;
+});
