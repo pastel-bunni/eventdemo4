@@ -41,3 +41,10 @@ footer{padding:2rem 0;font-size:1rem;font-style:italic}
 .flap{background:#dfe4d1}
 .wax{font-size:1.25rem;white-space:nowrap}
 .wax{background:#a98b4f;box-shadow:inset 0 0 0 5px #947940;color:#fffdf8}
+.wax{border-radius:47% 53% 50% 50%/52% 48% 52% 48%;background:radial-gradient(circle at 35% 30%,#d9bd80,#a98b4f 55%,#7f6635);box-shadow:0 3px 5px #0005,inset 0 0 3px #fff6;color:#fff8e8;text-shadow:0 1px 2px #4a3a1a;line-height:4.4rem}
+.wax::before{content:"";position:absolute;inset:.45rem;border-radius:50%;box-shadow:inset 0 2px 4px #0006,0 1px 1px #fff7}
+
+#seal .wax{display:flex;align-items:center;justify-content:center;line-height:1;padding:.45rem .45rem 0 0}
+
+#seal .wax{padding:0}
+.wax svg{display:block;width:100%;height:100%;fill:currentColor}
