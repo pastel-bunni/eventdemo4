@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Steve1 & Steve2 are getting married</title>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="intro" hidden>
+  <button id="seal" aria-label="Open your invitation">
+    <span class="letter">Steve1 &amp; Steve2</span>
+    <span class="pocket"></span>
+    <span class="flap"></span>
+    <span class="wax">S&amp;S</span>
+  </button>
+  <p>Tap the seal to open</p>
+</div>
+<main>
+<header>
+  <svg class="sprig" viewBox="0 0 200 40" aria-hidden="true"><path d="M10 20H190" fill="none"/><ellipse cx="35" cy="13" rx="10" ry="4" transform="rotate(35 35 13)"/><ellipse cx="35" cy="27" rx="10" ry="4" transform="rotate(-35 35 27)"/><ellipse cx="60" cy="13" rx="10" ry="4" transform="rotate(35 60 13)"/><ellipse cx="60" cy="27" rx="10" ry="4" transform="rotate(-35 60 27)"/><ellipse cx="140" cy="13" rx="10" ry="4" transform="rotate(-35 140 13)"/><ellipse cx="140" cy="27" rx="10" ry="4" transform="rotate(35 140 27)"/><ellipse cx="165" cy="13" rx="10" ry="4" transform="rotate(-35 165 13)"/><ellipse cx="165" cy="27" rx="10" ry="4" transform="rotate(35 165 27)"/><circle cx="100" cy="20" r="6"/></svg>
+  <p>Together with their families</p>
+  <h1>Steve1 <span>&amp;</span> Steve2</h1>
+  <p>request the pleasure of your company<br>at their wedding</p>
+  <p><strong>Saturday, the twelfth of June 2027<br>at one o’clock<br>The Orchard Barn, Little Appleby</strong></p>
+  <p><em id="count"></em></p>
+  <a class="btn" href="#rsvp">Reply to the invitation</a>
+</header>
+
+<section>
+  <h2>Our story</h2>
+  <p>Steve1 and Steve2, one coffee order. The barista called “Steve”, both reached for the same cup, and neither has let go of the other since.</p>
+</section>
+
+<section>
+  <h2>Order of the day</h2>
+  <ol>
+    <li><b>1:00</b><span>Ceremony at The Orchard Barn</span></li>
+    <li><b>2:00</b><span>Drinks and photos in the garden</span></li>
+    <li><b>4:00</b><span>Wedding breakfast and speeches</span></li>
+    <li><b>7:30</b><span>First dance and evening celebrations</span></li>
+    <li><b>11:30</b><span>Sparkler send-off</span></li>
+  </ol>
+</section>
+
+<section>
+  <h2>The venue</h2>
+  <p>The Orchard Barn, 1 Blossom Lane, Little Appleby. Free parking on site, and taxis can collect from the front gate.</p>
+</section>
+
+<section id="rsvp">
+  <h2>Kindly reply</h2>
+  <form id="form">
+    <label>Your name<input id="name" required></label>
+    <label>Will you be there?<select id="going"><option value="yes">Joyfully accepts</option><option value="no">Regretfully declines</option></select></label>
+    <label>Dietary requirements<input placeholder="Vegetarian, allergies…"></label>
+    <button>Send RSVP</button>
+  </form>
+</section>
+
+<footer>
+  <svg class="sprig" viewBox="0 0 200 40" aria-hidden="true"><path d="M10 20H190" fill="none"/><ellipse cx="35" cy="13" rx="10" ry="4" transform="rotate(35 35 13)"/><ellipse cx="35" cy="27" rx="10" ry="4" transform="rotate(-35 35 27)"/><ellipse cx="60" cy="13" rx="10" ry="4" transform="rotate(35 60 13)"/><ellipse cx="60" cy="27" rx="10" ry="4" transform="rotate(-35 60 27)"/><ellipse cx="140" cy="13" rx="10" ry="4" transform="rotate(-35 140 13)"/><ellipse cx="140" cy="27" rx="10" ry="4" transform="rotate(35 140 27)"/><ellipse cx="165" cy="13" rx="10" ry="4" transform="rotate(-35 165 13)"/><ellipse cx="165" cy="27" rx="10" ry="4" transform="rotate(35 165 27)"/><circle cx="100" cy="20" r="6"/></svg><br>portfolio entry for me :3</footer>
+</main>
+
+<dialog id="thanks">
+  <h3 id="msg"></h3>
+  <p>This is a demo, so nothing was actually sent.</p>
+  <form method="dialog"><button>Close</button></form>
+</dialog>
+
+<script src="script.js"></script>
+</body>
+</html>
